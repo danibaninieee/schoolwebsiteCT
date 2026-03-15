@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RTPM-DSHS Website</title>
+
+<style>
+
+html, body{
+margin:0;
+padding:0;
+scroll-behavior:smooth;
+font-family:Arial, sans-serif;
+background:black;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+align-items:center;
+padding:10px 30px;
+background:black;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+/* LOGO */
+.logo{
+height:50px;
+}
+
+/* HERO SECTION */
+.hero{
+height:100vh;
+background-image:url("principal.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding-top:50px;
+}
+
+/* TITLE */
+.hero h1{
+color:pink;
+-webkit-text-stroke:2px black;
+font-size:70px;
+margin-bottom:20px;
+font-weight:bold;
+}
+
+/* BUTTON */
+.btn{
+background:pink;
+color:black;
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:10px;
+}
+
+.btn:hover{
+background:#ff69b4;
+}
+
+/* MOTTO */
+.motto{
+margin-top:15px;
+font-style:italic;
+}
+
+/* VIDEO SECTION */
+.video-section{
+text-align:center;
+margin:60px 0;
+}
+
+/* ABOUT SECTION */
+.info{
+padding:60px 20px;
+max-width:800px;
+margin:0 auto;
+}
+
+.info h2{
+text-align:center;
+}
+
+.info p{
+text-align:left;
+line-height:1.8;
+}
+
+/* IMAGE GALLERY */
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:40px;
+}
+
+.gallery img{
+width:250px;
+margin:10px;
+border-radius:10px;
+}
+
+/* AWARDS */
+.awards{
+padding:60px 20px;
+text-align:center;
+}
+
+.awards h2{
+color:pink;
+font-size:40px;
+margin-bottom:30px;
+}
+
+.award-gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+margin-bottom:40px;
+}
+
+.award-gallery img{
+width:200px;
+margin:10px;
+border-radius:10px;
+}
+
+.awards ul{
+list-style:none;
+padding:0;
+max-width:600px;
+margin:0 auto;
+text-align:left;
+}
+
+.awards li{
+font-size:18px;
+padding:10px 0;
+border-bottom:1px solid #333;
+}
+
+/* CONTACT */
+.contact{
+background:#111;
+padding:60px 20px;
+text-align:center;
+}
+
+.contact h2{
+color:pink;
+font-size:40px;
+margin-bottom:30px;
+}
+
+/* FOOTER */
+.footer{
+background:#111;
+text-align:center;
+padding:30px 20px;
+border-top:1px solid #333;
+}
+
+.footer h3{
+color:pink;
+margin-bottom:20px;
+}
+
+.footer p{
+margin:5px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<img src="logo.png" class="logo">
+</div>
+
+<!-- HERO -->
+<div class="hero">
+
+<h1>Welcome to Ramon Teves Pastor Memorial Dumaguete Science High School!</h1>
+
+<a href="#info">
+<button class="btn">Learn More!</button>
+</a>
+
+<a href="#contact">
+<button class="btn">Contact Us!</button>
+</a>
+
+<p class="motto">"Scientia et Vita!"</p>
+
+</div>
+
+<!-- VIDEO -->
+<div class="video-section">
+
+<video width="700" controls>
+<source src="promotional-video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+</div>
+
+<!-- ABOUT -->
+<div id="info" class="info">
+
+<h2>About Our School</h2>
+
+<p>
+RTPM-DSHS (Ramon Teves Pastor Memorial – Dumaguete Science High School) is a premier institution dedicated to providing quality education in science, technology, and the arts. Since its establishment, the school has been committed to nurturing young minds to become responsible, innovative, and community-oriented leaders. The school offers a rigorous curriculum designed to challenge students academically while also developing their creativity, analytical thinking, and problem-solving skills.
+</p>
+
+<p>
+With highly qualified teachers, modern laboratories, and a supportive learning environment, RTPM-DSHS empowers students to achieve excellence both inside and outside the classroom. Students actively participate in science fairs, math competitions, cultural events, and sports activities, allowing them to discover their passions and develop confidence.
+</p>
+
+<p>
+Join the RTPM-DSHS community and become part of a school that values knowledge, innovation, and character. Explore our programs, participate in our events, and experience a place where future leaders and innovators are shaped.
+</p>
+
+<div class="gallery">
+
+<img src="socorro.jpg">
+<img src="titanium.jpg">
+<img src="friends.jpg">
+<img src="gym.jpg">
+
+</div>
+
+</div>
+
+<!-- AWARDS -->
+<div class="awards">
+
+<h2>Our Awards</h2>
+
+<div class="award-gallery">
+
+<img src="2024.jpg">
+<img src="chada.jpg">
+<img src="2023fest.jpg">
+<img src="2023.jpg">
+
+</div>
+
+<ul>
+<li>🏆 Champion of the Sandurot Festival – 2024</li>
+<li>🏅 Chada Awards – 2025</li>
+<li>🎖 Champion of the Sandurot Festival (School Category) – 2023</li>
+<li>🏆 Special Awards in the Sandurot Festival – 2023</li>
+</ul>
+
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<p>Email: rtpmdshs@deped.gov.ph</p>
+
+<p>
+Address:
+<a href="https://goo.gl/maps/examplelink" target="_blank" style="color:pink;text-decoration:none;">
+Maria Asuncion Village, Daro, Dumaguete City, Negros Oriental, Philippines
+</a>
+</p>
+
+</div>
+
+<!-- DEVELOPERS -->
+<div class="footer">
+
+<h3>Developers</h3>
+
+<p>Kryz Danielle Agnes - Head Developer</p>
+<p>Hailie Devon Saludar - Assistant Developer</p>
+<p>Rannie June Ragas - Back-end Engineer</p>
+<p>Earl James Birao - Researcher</p>
+<p>Kristina Chloese Duran - Project Manager</p>
+<p>Elerain Halasan - Researcher 2</p>
+
+<p>© 2026 RTPM-DSHS. All rights reserved.</p>
+
+</div>
+
+</body>
+</html>
